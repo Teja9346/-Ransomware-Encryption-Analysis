@@ -1,0 +1,20 @@
+# Core dependencies
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.1
+seaborn==0.13.2
+
+# Cryptography and file analysis
+cryptography==42.0.7
+python-magic==0.4.27
+
+# Machine learning (optional for detection)
+scikit-learn==1.5.1
+
+# File and visualization handling
+opencv-python==4.10.0.84
+json5==0.9.24
+
+# Development and Jupyter support
+jupyter==1.0.0
+notebook==7.2.0
